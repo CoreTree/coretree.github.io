@@ -42,7 +42,7 @@ const projects = [
       github: "/travelingsalesman"
     },
   ]
-  github_url = "https://github.com/riigess"
+  github_url = "https://github.com/coretree"
 
   projects.forEach(function(proj) {
     const projCont = document.getElementById("projects-container");
@@ -63,7 +63,7 @@ const projects = [
     newColB.classList.add("col-12");
 
     const newAnch = document.createElement("a");
-    newAnch.href = "https://github.com/riigess" + proj.github;
+    newAnch.href = "https://github.com/coretree" + proj.github;
     newAnch.classList.add("btn");
     newAnch.classList.add("btn-primary");
     newAnch.id = "btn-git";
